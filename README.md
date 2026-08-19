@@ -1,9 +1,13 @@
 # 🎬 MovieIQ — Predictive Analytics on Film Success
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://movieiq-predictive-analytics-on-film-success-bjdob4uzfgwuzr7et.streamlit.app/)
+
 Predicting whether a film will be **profitable** (`revenue > budget`) from its key
 indicators — budget, popularity, runtime, average rating and genre — with an
 exploratory analysis, formal statistical tests, a Random Forest classifier, and
 an interactive Streamlit dashboard.
+
+**Live App**: [https://movieiq-predictive-analytics-on-film-success-bjdob4uzfgwuzr7et.streamlit.app/](https://movieiq-predictive-analytics-on-film-success-bjdob4uzfgwuzr7et.streamlit.app/)
 
 Built for the **Innovexis internship project**.
 
@@ -95,7 +99,7 @@ there are no pickled model files to break across library versions.
 6. You'll get a public URL like `https://<your-app>.streamlit.app` — paste it
    below.
 
-> **Live app:** _add your Streamlit URL here after deploying_
+> **Live app:** [https://movieiq-predictive-analytics-on-film-success-bjdob4uzfgwuzr7et.streamlit.app/](https://movieiq-predictive-analytics-on-film-success-bjdob4uzfgwuzr7et.streamlit.app/)
 
 ---
 
