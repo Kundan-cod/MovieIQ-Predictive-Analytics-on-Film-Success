@@ -1,0 +1,13 @@
+# Native Streamlit theming — no custom HTML/CSS, no extra libraries.
+# This is Streamlit's own configuration, applied automatically at runtime.
+
+[theme]
+base = "light"
+primaryColor = "#1F5C8B"              # deep, trustworthy analytics blue
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF2F6"  # soft slate for sidebar / cards / tables
+textColor = "#161A1D"
+font = "sans serif"
+
+[server]
+headless = true
